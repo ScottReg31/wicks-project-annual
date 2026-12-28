@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="wicks-project-annual" x1="10" y1="6" x2="52" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e37230"/>
+      <stop offset="1" stop-color="#983513"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="url(#wicks-project-annual)"/>
+  <rect x="12" y="33" width="10" height="17" rx="2.5" fill="#ffd6a3"/>
+  <rect x="27" y="23" width="10" height="27" rx="2.5" fill="#ffebcc"/>
+  <rect x="42" y="12" width="10" height="38" rx="2.5" fill="#fff"/>
+</svg>
